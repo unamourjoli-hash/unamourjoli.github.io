@@ -1,0 +1,146 @@
+body {
+  background: #c9c9c9;
+  color: #000000;
+  font-family: sans-serif;
+  margin: 0;
+}
+
+header {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 50px 20px;
+}
+
+h2 {
+  border-left: 4px solid #000000;
+  padding-left: 10px;
+}
+
+h3 {
+  margin-top: 30px;
+  color: #000000;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.card {
+  position: relative;
+  height: 300px;
+  overflow: visible;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s ease;
+}
+
+/* 🔥 핵심: 위치 고정 + 확대 */
+.card:hover img {
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  transform: scale(1.4);
+
+  width: auto;
+  height: auto;
+  max-width: 500px;
+  max-height: 500px;
+
+  z-index: 20;
+  background: #2a2a2a;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.7);
+}
+
+.card:hover {
+  z-index: 20;
+}
+
+/* 링크 */
+.links {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.links a {
+  border: 1px solid #000000;
+  padding: 15px 30px;
+  text-decoration: none;
+  color: #000000;
+  transition: 0.3s;
+}
+
+.links a:hover {
+  background: #fff;
+  color: #000;
+}
+
+/*pdf*/
+.pdf {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.pdf a {
+  border: 1px solid #000000;
+  padding: 15px 30px;
+  text-decoration: none;
+  color: #000000;
+  transition: 0.3s;
+}
+
+.pdf a:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* 자격증 */
+.cert {
+  border: 1px solid #444;
+  padding: 20px;
+  text-align: center;
+}
+
+.cert span {
+  display: block;
+  margin-top: 8px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+.cert:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* 🔥 상단 진행바 */
+#progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  background: #000; /* 흰 배경이면 검정 추천 */
+  z-index: 9999;
+}
+
+footer {
+  text-align: center;
+  padding: 40px 0;
+  color: #000000;
+  font-size: 14px;
+}
